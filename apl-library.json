@@ -1,20 +1,20 @@
 {
-  "name": "infobus",
-  "package": "infobus",
-  "version": "1.0.0",
-  "title": "مكتبة infobus — مكتبة infobus للغة APL للغة APL",
-  "description": "مكتبة infobus للغة APL. كلمات عربية للغة APL تلف حزمة infobus.",
-  "entry": "infobus_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "infobus"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "infobus"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-infobus"
+ "name": "infobus",
+ "package": "infobus",
+ "version": "1.0.0",
+ "title": "مكتبة infobus للغة APL",
+ "description": "مكتبة infobus للغة APL. كلمات عربية للغة APL تلف حزمة infobus.",
+ "entry": "infobus_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "infobus"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "infobus"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-infobus"
 }
