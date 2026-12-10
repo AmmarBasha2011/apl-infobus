@@ -3,7 +3,7 @@
  "package": "infobus",
  "version": "1.0.0",
  "title": "مكتبة infobus للغة APL",
- "description": "مكتبة infobus للغة APL. كلمات عربية للغة APL تلف حزمة infobus.",
+ "description": "الوصول إلى بيانات حافلات Infobús بأسماء عربية: العميل وأدوات سطر الأوامر.",
  "entry": "infobus_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
